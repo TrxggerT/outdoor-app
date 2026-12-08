@@ -1,0 +1,8 @@
+flask>=3.0
+gunicorn>=22.0
+mysql-connector-python>=9.0
+bcrypt>=4.1
+PyJWT>=2.8
+cloudinary>=1.40
+python-dotenv>=1.0
+certifi
