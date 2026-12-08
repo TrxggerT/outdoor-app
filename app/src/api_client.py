@@ -3,7 +3,7 @@ import os
 
 import requests
 
-BASE_URL = "http://127.0.0.1:5000"
+BASE_URL = "https://outdoor-api-eiy1.onrender.com"
 
 TIMEOUT = 60
 
